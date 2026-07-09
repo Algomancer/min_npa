@@ -1,4 +1,5 @@
 # min_npa
+<img width="256" height="256" alt="raw" src="https://github.com/user-attachments/assets/60c604de-03ba-4dc6-8275-eef3b578aea5" />
 
 Minimal implimentation of Neural Particle Automata: growing a 2D morphology.
 
