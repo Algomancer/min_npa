@@ -14,3 +14,4 @@ splatting loss, a disc of seeded particles grows into a target image and
 regenerates when damaged.
 
 The kernels (SPH perception, the fused training step, CUDA-graph rollouts)
+live in kernels.py; plotting lives in vis.py. Run `python train.py` 
